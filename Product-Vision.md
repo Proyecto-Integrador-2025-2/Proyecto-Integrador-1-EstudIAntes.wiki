@@ -10,5 +10,6 @@ That: Generates personalized weekly study plans using AI, based on the user’s 
 Unlike: Traditional static planners or generic calendar apps
 Our service: Adapts dynamically to each student’s availability and provides smart suggestions to optimize their study habits.
 
+This is our Product Vision Board:
 
 <img width="982" height="732" alt="image" src="https://github.com/user-attachments/assets/979e6f90-3d6a-4b78-9a2e-f8b1185df0ea" />
