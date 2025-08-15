@@ -258,9 +258,9 @@ FR20 | The system shall restrict access to planning features for non-logged-in u
 </li>
 </ul>
 <h1>4. <strong>Video</strong></h1>
-<p>[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/UjmI2xw9GJE)</p>
+[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/UjmI2xw9GJE)
 <h1>5. <strong>Project Management</strong></h1>
-<p>[**Go to the documentation**](https://github.com/orgs/Proyecto-Integrador-2025-2/projects/3)</p>
+[**Go to the documentation**](https://github.com/orgs/Proyecto-Integrador-2025-2/projects/3)
 
 </body>
 </html>
