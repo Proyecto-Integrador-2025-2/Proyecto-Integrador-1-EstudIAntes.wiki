@@ -257,6 +257,10 @@ FR20 | The system shall restrict access to planning features for non-logged-in u
 <p><strong>CR05:</strong> The system shall be deployable on cloud hosting with free-tier capacity during MVP stage.</p>
 </li>
 </ul>
+<h1>4. <strong>Video</strong></h1>
+<p>Link1</p>
+<h1>1. <strong>Project Management</strong></h1>
+<p>link2</p>
 
 </body>
 </html>
