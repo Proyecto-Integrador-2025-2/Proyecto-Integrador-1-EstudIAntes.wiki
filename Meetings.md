@@ -23,3 +23,18 @@
 - Punto 1
 - Punto 2
 - Punto 3
+
+
+# 🔍 Retrospectiva - Sprint X
+
+## ✅ Continuar haciendo
+- Buena comunicación en el equipo.
+- Actualizar el tablero de GitHub a diario.
+
+## 🚀 Empezar a hacer
+- Definir mejor las tareas antes de empezarlas.
+- Hacer commits más pequeños y frecuentes.
+
+## ⛔ Dejar de hacer
+- Esperar hasta último momento para subir cambios.
+- No documentar decisiones en la Wiki.
