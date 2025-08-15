@@ -264,7 +264,8 @@ FR20 | The system shall restrict access to planning features for non-logged-in u
 
 <h1>5. <strong>Project Management</strong></h1>
 <a href="https://github.com/orgs/Proyecto-Integrador-2025-2/projects/3" target="_blank"><strong>Go to the documentation</strong></a><br>
-<a href="https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings" target="_blank"><strong>Go to the Meetings File</strong></a>
+<a href="https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings" target="_blank"><strong>Go to the Meetings File</strong></a><br>
+<a href="https://www.figma.com/design/LFCIQqkZWtwAzzTf7XRiPx/estudIAntes?node-id=0-1&t=FJRsTabFJHPEEkxR-1 " target="_blank"><strong>Go to the Mockups</strong></a>
 
 </body>
 </html>
