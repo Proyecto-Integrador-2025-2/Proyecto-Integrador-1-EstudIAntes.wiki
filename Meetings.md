@@ -5,7 +5,7 @@
 
 ---
 
-## 🔄 Estado de avances
+##  Estado de avances
 
 **[Nombre1]**
 1. ¿Qué hice la semana pasada?: ...
@@ -25,16 +25,16 @@
 - Punto 3
 
 
-# 🔍 Retrospectiva - Sprint X
+#  Retrospectiva - Sprint X
 
-## ✅ Continuar haciendo
+##  Continuar haciendo
 - Buena comunicación en el equipo.
 - Actualizar el tablero de GitHub a diario.
 
-## 🚀 Empezar a hacer
+##  Empezar a hacer
 - Definir mejor las tareas antes de empezarlas.
 - Hacer commits más pequeños y frecuentes.
 
-## ⛔ Dejar de hacer
+##  Dejar de hacer
 - Esperar hasta último momento para subir cambios.
 - No documentar decisiones en la Wiki.
