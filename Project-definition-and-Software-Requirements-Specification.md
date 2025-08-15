@@ -1,15 +1,13 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Perfecto, chapi 💖<br>
-Te lo dejo <strong>totalmente estilizado en Markdown</strong>, con títulos, negritas, listas limpias y formato que se verá bonito y fácil de leer en la wiki de GitHub.</p>
 <hr>
-<h1>📖 1. <strong>Introduction</strong></h1>
+<h1> 1. <strong>Introduction</strong></h1>
 <p>Esta sección presenta una visión general de los <strong>requisitos</strong> y el <strong>alcance</strong> del sistema <strong>EstudIAntes</strong>. Incluye la <strong>perspectiva del producto</strong>, sus <strong>funciones principales</strong>, las <strong>características de los usuarios</strong> y las <strong>limitaciones</strong> del sistema.</p>
 <hr>
 <h2><strong>1.1 Product Perspective</strong></h2>
 <p><strong>EstudIAntes</strong> es una <strong>aplicación web independiente</strong> que genera <strong>planes de estudio semanales personalizados</strong> para estudiantes universitarios mediante <strong>inteligencia artificial</strong>.</p>
 <p>No forma parte de un sistema empresarial integrado, aunque podrá ampliarse en futuras versiones para conectarse con herramientas externas como <strong>Google Calendar</strong> o <strong>Microsoft Outlook</strong>.</p>
-<p><strong>🔹 Restricciones operativas:</strong></p>
+<p><strong> Restricciones operativas:</strong></p>
 <ul>
 <li>
 <p><strong>System interfaces:</strong> Sin dependencias externas; posible integración futura con APIs de calendarios.</p>
@@ -41,41 +39,41 @@ Te lo dejo <strong>totalmente estilizado en Markdown</strong>, con títulos, neg
 <p><strong>Funciones principales del sistema:</strong></p>
 <ol>
 <li>
-<p>🆕 Registro y autenticación de usuarios.</p>
+<p> Registro y autenticación de usuarios.</p>
 </li>
 <li>
-<p>📅 Ingreso de horarios de clase y tiempos no disponibles.</p>
+<p> Ingreso de horarios de clase y tiempos no disponibles.</p>
 </li>
 <li>
-<p>⏳ Ingreso de bloques de estudio disponibles.</p>
+<p> Ingreso de bloques de estudio disponibles.</p>
 </li>
 <li>
-<p>🤖 Generación de planes semanales personalizados mediante IA.</p>
+<p> Generación de planes semanales personalizados mediante IA.</p>
 </li>
 <li>
-<p>💾 Opción para guardar y consultar planes.</p>
+<p> Opción para guardar y consultar planes.</p>
 </li>
 <li>
-<p>📱 Diseño adaptable a móviles y escritorio.</p>
+<p> Diseño adaptable a móviles y escritorio.</p>
 </li>
 <li>
-<p>✏️ <em>(Futuro)</em> Regeneración o edición manual de planes.</p>
+<p> <em>(Futuro)</em> Regeneración o edición manual de planes.</p>
 </li>
 </ol>
 <hr>
 <h2><strong>1.3 User Characteristics</strong></h2>
 <ul>
 <li>
-<p><strong>🎯 Grupo objetivo:</strong> Estudiantes de Ingeniería de Sistemas en <strong>EAFIT</strong>.</p>
+<p><strong> Grupo objetivo:</strong> Estudiantes de Ingeniería de Sistemas en <strong>EAFIT</strong>.</p>
 </li>
 <li>
-<p><strong>🎓 Nivel educativo:</strong> Pregrado.</p>
+<p><strong> Nivel educativo:</strong> Pregrado.</p>
 </li>
 <li>
-<p><strong>💻 Habilidades técnicas:</strong> Conocimientos básicos de informática y navegación web.</p>
+<p><strong> Habilidades técnicas:</strong> Conocimientos básicos de informática y navegación web.</p>
 </li>
 <li>
-<p><strong>♿ Consideraciones especiales:</strong></p>
+<p><strong> Consideraciones especiales:</strong></p>
 <ul>
 <li>
 <p>Interfaz accesible para usuarios con poca experiencia técnica.</p>
@@ -90,43 +88,43 @@ Te lo dejo <strong>totalmente estilizado en Markdown</strong>, con títulos, neg
 <h2><strong>1.4 Limitations</strong></h2>
 <ul>
 <li>
-<p><strong>📜 Regulatorio:</strong> Cumplimiento de leyes de protección de datos (<strong>GDPR</strong>, leyes locales).</p>
+<p><strong> Regulatorio:</strong> Cumplimiento de leyes de protección de datos (<strong>GDPR</strong>, leyes locales).</p>
 </li>
 <li>
-<p><strong>💻 Hardware:</strong> Solo disponible en dispositivos con navegador web; no habrá modo offline en la versión inicial.</p>
+<p><strong> Hardware:</strong> Solo disponible en dispositivos con navegador web; no habrá modo offline en la versión inicial.</p>
 </li>
 <li>
-<p><strong>🔗 Integraciones:</strong> Sin conexión directa con calendarios externos en la versión MVP.</p>
+<p><strong> Integraciones:</strong> Sin conexión directa con calendarios externos en la versión MVP.</p>
 </li>
 <li>
-<p><strong>👥 Operación paralela:</strong> No admite sesiones simultáneas con la misma cuenta.</p>
+<p><strong> Operación paralela:</strong> No admite sesiones simultáneas con la misma cuenta.</p>
 </li>
 <li>
-<p><strong>🗂 Auditoría:</strong> Solo registros básicos de acceso (sin bitácora detallada).</p>
+<p><strong> Auditoría:</strong> Solo registros básicos de acceso (sin bitácora detallada).</p>
 </li>
 <li>
-<p><strong>🔒 Control:</strong> El usuario solo gestiona sus propios datos.</p>
+<p><strong> Control:</strong> El usuario solo gestiona sus propios datos.</p>
 </li>
 <li>
-<p><strong>🌐 Protocolo:</strong> Operación vía <strong>HTTPS</strong>.</p>
+<p><strong> Protocolo:</strong> Operación vía <strong>HTTPS</strong>.</p>
 </li>
 <li>
-<p><strong>⚙️ Calidad:</strong> &gt;95% de disponibilidad, sin errores críticos.</p>
+<p><strong> Calidad:</strong> &gt;95% de disponibilidad, sin errores críticos.</p>
 </li>
 <li>
-<p><strong>⚠️ Criticidad:</strong> Baja a moderada (herramienta de apoyo académico).</p>
+<p><strong> Criticidad:</strong> Baja a moderada (herramienta de apoyo académico).</p>
 </li>
 <li>
-<p><strong>🔐 Seguridad:</strong> Autenticación y cifrado básicos.</p>
+<p><strong> Seguridad:</strong> Autenticación y cifrado básicos.</p>
 </li>
 <li>
-<p><strong>🧠 Usabilidad:</strong> Interfaz sencilla y sin sobrecarga cognitiva.</p>
+<p><strong> Usabilidad:</strong> Interfaz sencilla y sin sobrecarga cognitiva.</p>
 </li>
 </ul>
 <hr>
-<h1>📚 2. <strong>References</strong></h1>
+<h1> 2. <strong>References</strong></h1>
 <h3><strong>a) Sample Input/Output</strong></h3>
-<p><strong>📥 Input:</strong></p>
+<p><strong> Input:</strong></p>
 <ul>
 <li>
 <p>Horario de clases: Día, hora inicio, hora fin, nombre de la asignatura.</p>
@@ -138,7 +136,7 @@ Te lo dejo <strong>totalmente estilizado en Markdown</strong>, con títulos, neg
 <p>Preferencias adicionales: Enfoque de estudio (examen, tareas, lectura).</p>
 </li>
 </ul>
-<p><strong>📤 Output:</strong></p>
+<p><strong> Output:</strong></p>
 <ul>
 <li>
 <p>Plan semanal: Tabla con días, bloques y actividades asignadas por la IA.</p>
@@ -175,7 +173,7 @@ La solución propone <strong>reducir la carga cognitiva</strong> y <strong>mejor
 </li>
 </ul>
 <hr>
-<h1>⚙️ 3. <strong>Specific Requirements</strong></h1>
+<h1> 3. <strong>Specific Requirements</strong></h1>
 <h2><strong>3.1 Functional Requirements (FR)</strong></h2>
 
 ID | Requisito
