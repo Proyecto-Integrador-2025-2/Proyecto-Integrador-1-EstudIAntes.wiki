@@ -19,7 +19,7 @@
 
 ---
 
-## 📝 Notas generales
+##  Notas generales
 - Punto 1
 - Punto 2
 - Punto 3
