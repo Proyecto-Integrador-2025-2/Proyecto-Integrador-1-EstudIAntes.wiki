@@ -41,7 +41,7 @@
 
 ---
 
-# Retrospective - Sprint X
+# Retrospective - Sprint 1
 
 ## Keep Doing
 - Maintain good communication within the team.
