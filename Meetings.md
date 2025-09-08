@@ -57,9 +57,9 @@
 
 ---
 
-# Meeting - Week 4
+# Meeting - Week 8
 
-**Date:** 08/11/2025  
+**Date:** 09/05/2025  
 **Participants:** Miguel Ángel Correa Piedrahíta, Laura Ortiz Usme, Samuel Lenis Mira, Valentina Zapata Acosta, Julian Osorio Alturo
 
 ---
