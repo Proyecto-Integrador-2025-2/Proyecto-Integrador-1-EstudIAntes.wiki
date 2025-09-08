@@ -41,7 +41,7 @@
 
 ---
 
-# Retrospective - Sprint 4
+# Retrospective - Sprint week 4
 
 ## Keep Doing
 - Maintain good communication within the team.
@@ -101,7 +101,7 @@
 
 ---
 
-# Retrospective - Sprint 4
+# Retrospective - Sprint week 8
 
 ## Keep Doing
 - Maintain fluid communication in stand-ups and chats.  
