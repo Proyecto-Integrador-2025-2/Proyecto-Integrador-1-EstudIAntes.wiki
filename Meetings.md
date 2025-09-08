@@ -55,6 +55,8 @@
 - Waiting until the last moment to push changes.
 - Failing to document decisions in the Wiki.
 
+---
+
 # Meeting - Week 4
 
 **Date:** 08/11/2025  
