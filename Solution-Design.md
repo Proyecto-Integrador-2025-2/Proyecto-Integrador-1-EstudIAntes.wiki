@@ -69,7 +69,7 @@ The result is returned to the browser and displayed in the interface.
 Future: When AI is integrated, the Application Server will send data to the external service and process the response.
 
 
-* 1.2 Component Diagram
+##  1.2 Component Diagram
 
 ![Imagen de WhatsApp 2025-09-03 a las 21 57 19_e54aa82f](https://github.com/user-attachments/assets/4355b893-7668-4640-8527-60ac337226dc)
 
@@ -161,7 +161,7 @@ Database: Stores user data (SQLite + SQLAlchemy).
 External AI Service: Third-party AI service for recommendations (future).
 
 
-* 1.3 Relational Database Model
+### 1.3 Relational Database Model
 
 ![Imagen de WhatsApp 2025-09-03 a las 21 58 34_8a2151eb](https://github.com/user-attachments/assets/e48c41dd-df8c-4f15-91b7-549fd27378db)
 
