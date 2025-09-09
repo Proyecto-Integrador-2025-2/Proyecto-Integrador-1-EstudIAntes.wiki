@@ -1,4 +1,4 @@
-Estos mockups representan la interfaz gráfica de la app estudiAntes, mostrando cómo el usuario interactúa con su plan de estudio.
+Estos mockups representan la interfaz gráfica de la app estudiAntes, mostrando cómo el usuario interactúa con su plan de estudio. A continuación se dará una explicación breve de cómo serán las funciones más importantes del programa:
 
 1. Pantalla de inicio / Dashboard.
 ¿Qué? → Muestra el plan de estudio diario, con materias, horarios y estado (Completado / Pendiente).
