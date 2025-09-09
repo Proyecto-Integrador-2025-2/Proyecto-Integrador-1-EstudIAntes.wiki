@@ -1,4 +1,4 @@
-* 1.1 Deployment Diagram
+** 1.1 Deployment Diagram
 
 ![Imagen de WhatsApp 2025-09-03 a las 21 56 14_eec7c567](https://github.com/user-attachments/assets/3650e746-ec8c-454b-b373-4ad10593b37f)
 
