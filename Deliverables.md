@@ -9,16 +9,16 @@
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
-   - [Logo](Deliverable-3:-MVP#logo)  
-   - [Slogan](Deliverable-3:-MVP#slogan)  
-   - [Color palette](Deliverable-3:-MVP#color-palette)  
-   - [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
+   2.1 [Logo](Deliverable-3:-MVP#logo)  
+   2.2 [Slogan](Deliverable-3:-MVP#slogan)  
+   2.3 [Color palette](Deliverable-3:-MVP#color-palette)  
+   2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
 
 ## 3. [Repository](Deliverable-3:-MVP#repository)  
-   - [Links](Deliverable-3:-MVP#links)  
-   - [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
-   - [Commit Convention](Deliverable-3:-MVP#commit-convention)  
-   - [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
+   3.1 [Links](Deliverable-3:-MVP#links)  
+   3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
+   3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)  
+   3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
 
 ## 4. [Video](Deliverable-3:-MVP#video)
 
