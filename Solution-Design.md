@@ -44,7 +44,7 @@
 
 ## 1.2 Component Diagram
 
-![Component Diagram](https://github.com/user-attachments/assets/4355b893-7668-4640-8527-60ac337226dc)
+<img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/23862a6c-5d50-4a99-842f-638b735d25f2" />
 
 ### 1. User Interface (Frontend Web)
 - **Purpose:** Displays the application in the browser (main menu, schedule management, weekly routine view).  
