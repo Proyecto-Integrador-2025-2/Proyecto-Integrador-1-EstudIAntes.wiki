@@ -1,6 +1,6 @@
 ## 1.1 Deployment Diagram
 
-![Deployment Diagram](https://github.com/user-attachments/assets/3650e746-ec8c-454b-b373-4ad10593b37f)
+<img width="961" height="395" alt="image" src="https://github.com/user-attachments/assets/80ce4193-f97f-49a7-966d-7cac7285645b" />
 
 ### 1. Client (Browser)
 - **What it is:** The computer or mobile phone of the Systems Engineering student at EAFIT.  
