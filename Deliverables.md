@@ -1,9 +1,8 @@
-Deliverable 3: MVP
 
 ---
 
 <details>
-  <summary><strong>Deliverable 1: Project definition and Software Requirements Specification</strong></summary>
+  <summary><strong>Deliverable 3: MVP</strong></summary>
 
 1. [Introduction](Deliverable-1:-Project-definition-and-Software-Requirements-Specification#introduction)
    - [Purpose](Deliverable-1:-Project-definition-and-Software-Requirements-Specification#purpose)
