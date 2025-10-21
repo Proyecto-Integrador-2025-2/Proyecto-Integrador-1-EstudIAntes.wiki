@@ -33,7 +33,7 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 
 ## 3. [Repository](Deliverable-3:-MVP#repository)  
    3.1 [Links](Deliverable-3:-MVP#links)  
-   - 🔗 [Repo](https://github.com/Alejoso/Quote-Build)  
+   - 🔗 [Repo](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes)  
    - 📘 [Wiki](https://github.com/Alejoso/Quote-Build/wiki)  
    - 🔄 [PRs](https://github.com/Alejoso/Quote-Build/pulls)  
    - 🐞 [Issues](https://github.com/Alejoso/Quote-Build/issues)  
