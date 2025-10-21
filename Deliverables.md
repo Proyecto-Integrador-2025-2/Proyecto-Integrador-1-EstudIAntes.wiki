@@ -73,12 +73,12 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 ## 5. [Project Management](Deliverable-3:-MVP#project-management)  
 
 ### 5.1 [Backlog](Deliverable-3:-MVP#backlog)  
-[https)
+[https://github.com/orgs/Proyecto-Integrador-2025-2/projects/2](https://github.com/orgs/Proyecto-Integrador-2025-2/projects/2)
 
 ---
 
 ### 5.2 [Weekly Meetings](Deliverable-3:-MVP#weekly-meetings)  
-[https)
+[https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings)
 
 ---
 
