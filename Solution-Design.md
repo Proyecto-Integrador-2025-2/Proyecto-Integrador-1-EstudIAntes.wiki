@@ -1,6 +1,6 @@
 ## 1.1 Deployment Diagram
 
-<img width="949" height="388" alt="image" src="https://github.com/user-attachments/assets/cda3a52a-7c8b-4563-ba1f-c19557897f5f" />
+<img width="1393" height="659" alt="image" src="https://github.com/user-attachments/assets/1323eca7-bf0d-4acb-9ef5-3afedc0044ce" />
 
 ### 1. Client (Browser)
 - **What it is:** The computer or mobile phone of the Systems Engineering student at EAFIT.  
@@ -44,7 +44,7 @@
 
 ## 1.2 Component Diagram
 
-<img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/23862a6c-5d50-4a99-842f-638b735d25f2" />
+<img width="1489" height="627" alt="image" src="https://github.com/user-attachments/assets/67ea8f16-ae12-4539-a66b-fd5ba793a4f9" />
 
 ### 1. User Interface (Frontend Web)
 - **Purpose:** Displays the application in the browser (main menu, schedule management, weekly routine view).  
