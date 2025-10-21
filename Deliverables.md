@@ -4,8 +4,12 @@
   <summary><strong>Deliverable 3: MVP</strong></summary>
 
 ## 1. [Architecture & Data](Deliverable-3:-MVP#architecture--data)  
-   1.1 [Deployment Diagram](Deliverable-3:-MVP#deployment-diagram)  
-   1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)  
+   1.1 [Deployment Diagram](Deliverable-3:-MVP#deployment-diagram)
+<img width="949" height="388" alt="image" src="https://github.com/user-attachments/assets/7d7514f5-0342-4e2b-9840-380d384633f3" />
+
+   1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)
+<img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/8b003877-6a79-4417-bcfb-19f6b22e8d0b" />
+
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
