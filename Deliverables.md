@@ -33,6 +33,11 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 
 ## 3. [Repository](Deliverable-3:-MVP#repository)  
    3.1 [Links](Deliverable-3:-MVP#links)  
+   - 🔗 [Repo](https://github.com/Alejoso/Quote-Build)  
+   - 📘 [Wiki](https://github.com/Alejoso/Quote-Build/wiki)  
+   - 🔄 [PRs](https://github.com/Alejoso/Quote-Build/pulls)  
+   - 🐞 [Issues](https://github.com/Alejoso/Quote-Build/issues)  
+   - ⚙️ [Actions](https://github.com/Alejoso/Quote-Build/actions)  
    3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
    3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)  
    3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
