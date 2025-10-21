@@ -11,6 +11,7 @@
 <img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/8b003877-6a79-4417-bcfb-19f6b22e8d0b" />
 
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
+<img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/1a9eec71-9ca3-4a05-b35a-8633a8e87fb1" />
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
    2.1 [Logo](Deliverable-3:-MVP#logo)  
