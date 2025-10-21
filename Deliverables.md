@@ -15,7 +15,7 @@
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
    2.1 [Logo](Deliverable-3:-MVP#logo)
-<img width="838" height="388" alt="image" src="https://github.com/user-attachments/assets/35cf374c-8556-462e-8b2e-6b1dcde1aa80" />
+<img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/35cf374c-8556-462e-8b2e-6b1dcde1aa80" />
   
    2.2 [Slogan](Deliverable-3:-MVP#slogan)
 
