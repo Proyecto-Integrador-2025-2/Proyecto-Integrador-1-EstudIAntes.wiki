@@ -14,7 +14,9 @@
 <img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/1a9eec71-9ca3-4a05-b35a-8633a8e87fb1" />
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
-   2.1 [Logo](Deliverable-3:-MVP#logo)  
+   2.1 [Logo](Deliverable-3:-MVP#logo)
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/35cf374c-8556-462e-8b2e-6b1dcde1aa80" />
+  
    2.2 [Slogan](Deliverable-3:-MVP#slogan)  
    2.3 [Color palette](Deliverable-3:-MVP#color-palette)  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
