@@ -18,7 +18,11 @@
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/35cf374c-8556-462e-8b2e-6b1dcde1aa80" />
   
    2.2 [Slogan](Deliverable-3:-MVP#slogan)
-   "EAFITense organizado, mente despejada." 
+
+   "EAFITense organizado, mente despejada."
+El uso de “EAFITense” conecta directamente con la comunidad estudiantil de la Universidad EAFIT, “Mente despejada” apela al bienestar mental, una necesidad clave en la vida universitaria y no más importante refuerza el sentido de pertenencia y orgullo institucional, haciendo que el mensaje se sienta personalizado y relevante.
+
+ 
 
    2.3 [Color palette](Deliverable-3:-MVP#color-palette)  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
