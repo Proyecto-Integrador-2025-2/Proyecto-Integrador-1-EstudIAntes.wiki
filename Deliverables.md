@@ -64,12 +64,29 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 
 ### 3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
 
+---
+
 ## 4. [Video](Deliverable-3:-MVP#video)
 
+---
+
 ## 5. [Project Management](Deliverable-3:-MVP#project-management)  
-   5.1 [Backlog](Deliverable-3:-MVP#backlog)  
-   5.2 [Weekly Meetings](Deliverable-3:-MVP#weekly-meetings)  
-   5.3 [Retrospective](Deliverable-3:-MVP#retrospective)
+
+### 5.1 [Backlog](Deliverable-3:-MVP#backlog)  
+[https)
+
+---
+
+### 5.2 [Weekly Meetings](Deliverable-3:-MVP#weekly-meetings)  
+[https)
+
+---
+
+### 5.3 [Retrospective](Deliverable-3:-MVP#retrospective)  
+[Record Sprint Retrospective after the Sprint Review. Answer the questions:]  
+- What should we **continue** to do (best practices)?  
+- What should we **start** doing (process improvements)?  
+- What should we **stop** doing (process problems and bottlenecks)?  
 
 </details>
 
