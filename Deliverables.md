@@ -18,7 +18,9 @@
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/35cf374c-8556-462e-8b2e-6b1dcde1aa80" />
   
    2.2 [Slogan](Deliverable-3:-MVP#slogan)
+
    "EAFITense organizado, mente despejada." 
+
    2.3 [Color palette](Deliverable-3:-MVP#color-palette)  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
 
