@@ -37,7 +37,8 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
    - 📘 [Wiki](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki)  
    - 🔄 [PRs](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/pulls)  
    - 🐞 [Issues](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/issues)  
-   - ⚙️ [Actions](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/actions/new)  
+   - ⚙️ [Actions](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/actions/new)
+  
    3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
    3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)  
    3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
