@@ -26,7 +26,7 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 
    2.3 [Color palette](Deliverable-3:-MVP#color-palette) 
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6ff4faa2-0a4a-4597-95e5-39610daf4b4e" />
+<img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/6ff4faa2-0a4a-4597-95e5-39610daf4b4e" />
 
  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
