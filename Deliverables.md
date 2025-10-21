@@ -87,7 +87,8 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 - What should we **continue** to do (best practices)?  
 - What should we **start** doing (process improvements)?  
 - What should we **stop** doing (process problems and bottlenecks)?
-[https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings)  
+
+-Retrospective: [https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Meetings)  
 
 </details>
 
