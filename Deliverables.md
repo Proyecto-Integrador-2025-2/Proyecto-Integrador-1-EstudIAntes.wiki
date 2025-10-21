@@ -36,7 +36,7 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
    - 🔗 [Repo](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes)  
    - 📘 [Wiki](https://github.com/Alejoso/Quote-Build/wiki)  
    - 🔄 [PRs](https://github.com/Alejoso/Quote-Build/pulls)  
-   - 🐞 [Issues](https://github.com/Alejoso/Quote-Build/issues)  
+   - 🐞 [Issues](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/issues)  
    - ⚙️ [Actions](https://github.com/Alejoso/Quote-Build/actions)  
    3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
    3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)  
