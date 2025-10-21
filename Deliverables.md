@@ -31,17 +31,38 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
 
-## 3. [Repository](Deliverable-3:-MVP#repository)  
-   3.1 [Links](Deliverable-3:-MVP#links)  
+---
+## 3. [Repository](Deliverable-3:-MVP#repository) 
+ 
+   ### 3.1 [Links](Deliverable-3:-MVP#links)  
    - 🔗 [Repo](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes)  
    - 📘 [Wiki](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki)  
    - 🔄 [PRs](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/pulls)  
    - 🐞 [Issues](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/issues)  
    - ⚙️ [Actions](https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/actions/new)
   
-   3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)  
-   3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)  
-   3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
+   ### 3.2 [Branching & PRs (TL;DR)](Deliverable-3:-MVP#branching--prs-tldr)
+
+- **Default branch:** `main`  
+- **Development branch:** `develop`  
+- **Work branches:** `feature/<short-name>` (e.g., `feature/phase-filter`)  
+- **Pull Requests:** required into `develop`; releases are merged from `develop` → `main`.
+
+---
+
+### 3.3 [Commit Convention](Deliverable-3:-MVP#commit-convention)
+
+- `feat:` new feature  
+- `fix:` bug fix  
+- `docs:` documentation-only change  
+- `chore:` tooling / maintenance  
+- `refactor:`, `test:`, `style:`, `ci:` as needed  
+
+
+---
+
+
+### 3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
 
 ## 4. [Video](Deliverable-3:-MVP#video)
 
