@@ -118,5 +118,67 @@
 - Leaving documentation of decisions incomplete.  
 - Concentrating too many critical dependencies on one member.  
 
+---
+
+# Meeting - Week 13
+
+**Date:** 10/20/2025  
+**Participants:** Miguel Ángel Correa Piedrahíta, Laura Ortiz Usme, Samuel Lenis Mira, Valentina Zapata Acosta, Julian Osorio Alturo
+
+---
+
+## Progress Status
+
+**[Miguel Ángel Correa Piedrahíta]**  
+1. What I did last week: Integrated the final version of the recommendation engine with the task manager and completed unit testing for core functions.  
+2. What I will do this week: Perform end-to-end testing across modules and prepare deployment on the Google Cloud instance.  
+3. Obstacles: Some API calls to the recommendation engine still return inconsistent responses under heavy load.  
+
+**[Laura Ortiz Usme]**  
+1. What I did last week: Refined the final UI components for the dashboard and implemented loading and error states for a better UX.  
+2. What I will do this week: Finalize styling consistency and build a responsive layout for the MVP presentation.  
+3. Obstacles: Minor style conflicts when combining Tailwind and custom CSS modules.  
+
+**[Samuel Lenis Mira]**  
+1. What I did last week: Completed API integration for authentication and authorization with persistent sessions.  
+2. What I will do this week: Add final logging and monitoring middleware to track user errors and API performance.  
+3. Obstacles: Server logs generate duplicate entries under certain async events.  
+
+**[Valentina Zapata Acosta]**  
+1. What I did last week: Optimized database queries and added indexes to reduce response times by ~35%.  
+2. What I will do this week: Run final data integrity checks and document database migration steps for production.  
+3. Obstacles: Some migration scripts require manual validation to avoid foreign-key conflicts.  
+
+**[Julian Osorio Alturo]**  
+1. What I did last week: Finalized Google Calendar API integration and added user notifications for sync events.  
+2. What I will do this week: Prepare the demo video showing the core functionality and deployment flow.  
+3. Obstacles: Limited time slots to record and edit the demo with team availability.  
+
+---
+
+## General Notes
+- All core MVP modules are complete and undergoing final testing.  
+- Minor performance issues remain but are being tracked and resolved.  
+- The team agreed to prepare deployment documentation and final presentation materials by the end of the week.  
+- Internal demo scheduled for October 22 to validate integration and UX flow.  
+
+---
+
+# Retrospective - Sprint Week 13
+
+## Keep Doing
+- Maintaining strong collaboration and consistent communication through daily updates.  
+- Testing each feature incrementally before integration.  
+- Using the GitHub board to track progress and assign responsibilities clearly.  
+
+## Start Doing
+- Automating deployment steps with CI/CD to avoid manual errors.  
+- Improving error logging and monitoring to detect issues early in production.  
+- Preparing standardized documentation templates for future modules or extensions.  
+
+## Stop Doing
+- Leaving minor frontend issues for the last moment before a demo.  
+- Overlapping tasks without explicit assignment, which causes redundant work.  
+- Delaying retrospective notes until after deliverable submission.  
 
 
