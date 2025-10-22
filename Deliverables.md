@@ -66,6 +66,28 @@ https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/
 
 ### 3.4 [Quick Repo Map](Deliverable-3:-MVP#quick-repo-map)
 
+/Proyecto-Integrador-1-EstudIAntes
+│
+├── busyschedule/            # Main logic for schedule management
+│   ├── models.py            # Defines models for schedules and blocks
+│   ├── views.py             # Views related to schedules
+│   ├── forms.py             # Forms for creating and editing schedules
+│   ├── urls.py              # Routes related to schedules
+│   ├── templates/           # HTML templates
+│   └── templatetags/        # Custom filters (if needed)
+│
+├── chat/                    # AI functionality
+│   ├── views.py             # Views related to AI
+│   ├── services.py          # Logic to interact with OpenAI API
+│   └── templates/           # Templates to interact with AI
+│
+├── content/                 # Content (stories, challenges)
+│   └── templates/           # Templates to display stories and challenges
+│
+├── manage.py                # Django management script
+├── requirements.txt         # Project dependencies
+└── .env                     # Configuration variables (including API keys)
+
 ---
 
 ## 4. Usability and Acceptance Testing Plan
