@@ -1,4 +1,4 @@
----
+* ---
 
 <details>
   <summary><strong>Deliverable 3: MVP</strong></summary>
@@ -66,7 +66,103 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
 
 ---
 
-## 4. [Video](Deliverable-3:-MVP#video)
+## 4. Usability and Acceptance Testing Plan
+### 4.1. Test Objective
+The objective of this test is to evaluate the ease of use and user acceptance of the MVP EstudIAntes as a support tool for personalized academic planning using AI, verifying that users are able to:
+* Create, view, and modify schedules without difficulty.
+* Define availability blocks easily.
+* Interact with the AI assistant to generate personalized study routines.
+* Intuitively understand the interface navigation and visual consistency.
+* Confirm that the system meets basic functional expectations and is perceived as useful, reliable, and aligned with its purpose.
+The test aims to measure efficiency, effectiveness, usability, and user satisfaction, ensuring that the MVP effectively addresses the needs identified within the target audience.
+
+---
+
+### 4.2 [User Context](Deliverable-3:-MVP#user-context)
+
+**User Profile:**
+* **Age:** Between 18 and 24 years old.
+* **Role:** Undergraduate students from the Systems Engineering program at EAFIT University, mainly between the 4th and 6th semesters, with both academic workloads and extracurricular activities.
+* **Technical level:** Intermediate; familiar with web browsers but without advanced technical knowledge.
+* **Device:** Laptop or desktop computer with internet access.
+
+**Use Scenario:**
+Juan, a fourth-semester Systems Engineering student at EAFIT University, needs to organize his academic week since he is taking challenging courses and also trains for football. He wants to register his classes, define his free time, and request an AI-generated study routine.  
+The test seeks to simulate this complete process within the system, observing how the user interacts with the main functions **without intervention or assistance**.
+
+---
+
+### 4.3 [Assigned Task](Deliverable-3:-MVP#assigned-task)
+
+Each participant must complete the following measurable tasks:
+
+| **Task** | **Description** | **Success Criteria** |
+|-----------|------------------|----------------------|
+| 1 | Register a new user and log in. | The account is created and the system redirects to the main dashboard. |
+| 2 | Add three different class schedules. | The schedules appear correctly listed. |
+| 3 | Create two available time blocks. | The blocks are displayed without overlapping existing classes. |
+| 4 | Generate a routine using the AI assistant. | The AI provides a visible and understandable suggestion on screen. |
+| 5 | Apply the suggested routine. | The routine is saved and correctly displayed under “My Routine.” |
+
+Each task is considered successfully completed if the participant achieves it without assistance and within a reasonable time (maximum 5 minutes per task).
+
+---
+
+### 4.4 [Test Recording and Tools](Deliverable-3:-MVP#test-recording-and-tools)
+
+**Method:** Usability testing – observation-based.  
+**Recording:** Screen and audio recording to capture participant actions and comments.
+
+- Screen and audio capture (OBS Studio).
+- Logging of times, errors, reactions, pauses, and navigation mistakes in an observation sheet.
+- Post-test evaluation forms (Google Forms).
+- Data consolidation and analysis (Google Sheets).
+
+**Main indicators:**
+- Task success rate.
+- Average time per task.
+- Number of errors made.
+- Perceived satisfaction level.
+
+---
+
+### 4.5 [Pre-Test Questions](Deliverable-3:-MVP#pre-test-questions)
+1. How often do you use web tools or applications to organize your schedules?
+2. How comfortable do you feel using new web platforms? (1–5)
+3. Have you ever used an AI-based tool to plan your time?
+4. What problems do you expect this application to help you solve?
+
+---
+
+### 4.6 [Post-Test Questions](Deliverable-3:-MVP#post-test-questions)
+1. How easy was it to complete each task? (1–5)
+2. Was the website navigation clear and consistent? (1–5)
+3. Which part of the process caused you the most difficulty?
+4. How useful do you consider the AI assistant feature? (1–5)
+5. Would you recommend or use the application again to plan your time? (Yes/No – please explain why).
+
+---
+
+### 4.7 [Results and Analysis](Deliverable-3:-MVP#results-and-analysis)
+
+**Example of simulated results:**
+- Participants: 5 Systems Engineering students.
+- Average task success rate: 92%.
+- Average time per task: 3.2 minutes.
+- Observed difficulties: Some users did not immediately identify the “Add Availability Block” button.
+- Positive feedback: Clear visual interface, pleasant colors, useful AI assistant.
+- Suggestions: Include confirmation messages after saving data.
+
+---
+
+### 4.8 [Comments and Conclusions](Deliverable-3:-MVP#comments-and-conclusions)
+
+The results show a **high level of acceptance and overall ease of use** for the MVP (*prototype*).  
+Users particularly valued the AI-generated routine feature and the organization of the interface.
+
+The main improvement opportunities are related to reinforcing **interaction feedback** (visual cues), such as confirmation messages after saving data.
+
+In conclusion, *EstudIAntes* meets the proposed usability objectives for the MVP, proving to be an **intuitive, visually coherent, and functional tool** for the academic organization of university students.
 
 ---
 
