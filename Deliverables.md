@@ -31,6 +31,8 @@ El uso de “EAFITense” conecta directamente con la comunidad estudiantil de l
  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
 
+https://github.com/Proyecto-Integrador-2025-2/Proyecto-Integrador-1-EstudIAntes/wiki/Mockups
+
 ---
 ## 3. [Repository](Deliverable-3:-MVP#repository) 
  
