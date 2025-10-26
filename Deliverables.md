@@ -14,6 +14,7 @@ This diagram illustrates the architecture of a web-based application built with 
 
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
 <img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/1a9eec71-9ca3-4a05-b35a-8633a8e87fb1" />
+This ERD outlines the data structure for a student planning system. It includes entities for Student, Class Schedule, and Study Plan, all linked to a central database. The AI Engine is connected to the Study Plan, indicating its role in generating personalized schedules. Relationships show how student data, academic activities, and AI-driven planning are integrated to support organized and healthy routines.
 
 ## 2. [Corporate Image](Deliverable-3:-MVP#corporate-image)  
    2.1 [Logo](Deliverable-3:-MVP#logo)
