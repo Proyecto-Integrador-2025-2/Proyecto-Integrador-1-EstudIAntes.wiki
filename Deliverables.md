@@ -5,7 +5,7 @@
 
 ## 1. [Architecture & Data](Deliverable-3:-MVP#architecture--data)  
    1.1 [Deployment Diagram](Deliverable-3:-MVP#deployment-diagram)
-<img width="949" height="388" alt="image" src="https://github.com/user-attachments/assets/7d7514f5-0342-4e2b-9840-380d384633f3" />
+<img width="875" height="398" alt="image" src="https://github.com/user-attachments/assets/7b662a5e-445d-4bd6-b17b-b9fb8bd5ea5e" />
 
    1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)
 <img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/8b003877-6a79-4417-bcfb-19f6b22e8d0b" />
