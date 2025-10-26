@@ -8,7 +8,7 @@
 <img width="875" height="398" alt="image" src="https://github.com/user-attachments/assets/7b662a5e-445d-4bd6-b17b-b9fb8bd5ea5e" />
 
    1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)
-<img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/8b003877-6a79-4417-bcfb-19f6b22e8d0b" />
+<img width="738" height="388" alt="image" src="https://github.com/user-attachments/assets/51a6ab34-6b68-4f4b-98d4-01f3da7067eb" />
 
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
 <img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/1a9eec71-9ca3-4a05-b35a-8633a8e87fb1" />
