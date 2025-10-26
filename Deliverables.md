@@ -10,6 +10,7 @@ This deployment diagram represents the architecture of a web application develop
 
    1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)
 <img width="738" height="388" alt="image" src="https://github.com/user-attachments/assets/51a6ab34-6b68-4f4b-98d4-01f3da7067eb" />
+
 This diagram illustrates the architecture of a web-based application built with Django. It includes a frontend interface using Bootstrap and Django templates, a backend composed of user management, task scheduling, and a recommendation engine, a SQLite database for storage, and an AI service deployed in a Docker container. The diagram highlights internal interactions between components, emphasizing modularity and integration of AI features.
 
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
