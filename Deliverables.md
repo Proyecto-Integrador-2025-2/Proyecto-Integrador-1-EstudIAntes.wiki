@@ -6,9 +6,11 @@
 ## 1. [Architecture & Data](Deliverable-3:-MVP#architecture--data)  
    1.1 [Deployment Diagram](Deliverable-3:-MVP#deployment-diagram)
 <img width="875" height="398" alt="image" src="https://github.com/user-attachments/assets/7b662a5e-445d-4bd6-b17b-b9fb8bd5ea5e" />
+This deployment diagram represents the architecture of a web application developed with Django. It includes a web client, an application server with functional modules, a SQLite database, and a Docker container hosting the AI ​​service. It shows how the components are internally connected to provide personalized recommendations to users.
 
    1.2 [Component Diagram](Deliverable-3:-MVP#component-diagram)
 <img width="738" height="388" alt="image" src="https://github.com/user-attachments/assets/51a6ab34-6b68-4f4b-98d4-01f3da7067eb" />
+This diagram illustrates the architecture of a web-based application built with Django. It includes a frontend interface using Bootstrap and Django templates, a backend composed of user management, task scheduling, and a recommendation engine, a SQLite database for storage, and an AI service deployed in a Docker container. The diagram highlights internal interactions between components, emphasizing modularity and integration of AI features.
 
    1.3 [Data Model](Deliverable-3:-MVP#data-model)
 <img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/1a9eec71-9ca3-4a05-b35a-8633a8e87fb1" />
@@ -20,7 +22,7 @@
    2.2 [Slogan](Deliverable-3:-MVP#slogan)
 
    "EAFITense organizado, mente despejada."
-El uso de “EAFITense” conecta directamente con la comunidad estudiantil de la Universidad EAFIT, “Mente despejada” apela al bienestar mental, una necesidad clave en la vida universitaria y no más importante refuerza el sentido de pertenencia y orgullo institucional, haciendo que el mensaje se sienta personalizado y relevante.
+The use of “EAFITense” connects directly with the EAFIT University student community. “Mente despejada” appeals to mental well-being, a key need in university life, and no less importantly, reinforces the sense of belonging and institutional pride, making the message feel personalized and relevant.
 
  
 
