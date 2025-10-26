@@ -34,6 +34,7 @@ The use of “EAFITense” connects directly with the EAFIT University student c
    2.3 [Color palette](Deliverable-3:-MVP#color-palette) 
 
 <img width="838" height="685" alt="image" src="https://github.com/user-attachments/assets/6ff4faa2-0a4a-4597-95e5-39610daf4b4e" />
+
 This color palette was carefully selected to reflect the identity of Universidad EAFIT, using various shades of blue—the institution’s signature color—alongside complementary tones that enhance clarity and organization. The blues evoke trust, calm, and academic focus, while the greens, yellows, and neutrals help visually structure the planner’s interface, making schedules easier to follow and personalize.
  
    2.4 [Main Interfaces](Deliverable-3:-MVP#main-interfaces)
